@@ -183,7 +183,7 @@ h3 {
 
 .hero {
     min-height: 100svh;
-    background: url('assets/hero-esthetique.png') center/cover no-repeat;
+    background: #f7f3ea url('assets/feliz-natal4.png') center/cover no-repeat;
     position: relative;
     display: flex;
     align-items: flex-end;
@@ -826,7 +826,6 @@ h3 {
 }
 
 @media(max-width:980px) {
-
     .desktop-nav,
     .header-cta {
         display: none
@@ -859,6 +858,8 @@ h3 {
 
     .hero {
         min-height: 850px;
+        background-size: cover;
+        background-position: center 42%;
         padding-bottom: 34px
     }
 
@@ -908,7 +909,8 @@ h3 {
 @media(max-width:620px) {
     .hero {
         min-height: 760px;
-        background-position: center
+        background-size: 100% auto;
+        background-position: center top
     }
 
     .hero-content {
@@ -917,7 +919,7 @@ h3 {
     }
 
     .hero-content h1 {
-        font-size: 2.35rem
+        font-size: 1.85rem
     }
 
     .actions,
