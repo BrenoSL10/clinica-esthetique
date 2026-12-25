@@ -909,14 +909,16 @@ h3 {
 @media(max-width:620px) {
     .hero {
         min-height: auto;
+        background-image: url('assets/hero-natal-celular.png');
         background-size: 100% auto;
         background-position: center top;
-        padding: 56.3vw 3% 34px
+        padding: 177.68vw 3% 34px
     }
 
     .hero-content {
         width: 94vw;
-        border-radius: 22px
+        border-radius: 22px;
+        margin-top: -92vw
     }
 
     .hero-content h1 {
